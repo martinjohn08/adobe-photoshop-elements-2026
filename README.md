@@ -74,3 +74,4 @@ Camera Raw profile and lens correction updates ship with point releases such as 
 Adobe, Photoshop, and Photoshop Elements are trademarks or registered trademarks of Adobe Inc. This page references Adobe Photoshop Elements 2026 for Windows and is not affiliated with or endorsed by Adobe. Version numbers and dates listed here reflect release tracking for the 2026 line.
 
 <!-- m:36093f0841 -->
+
